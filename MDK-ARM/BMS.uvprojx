@@ -589,9 +589,9 @@
           <GroupName>bsp</GroupName>
           <Files>
             <File>
-              <FileName>bps_oled.c</FileName>
+              <FileName>bsp_oled.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\bsp\bps_oled.c</FilePath>
+              <FilePath>..\bsp\bsp_oled.c</FilePath>
             </File>
           </Files>
         </Group>

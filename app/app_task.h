@@ -4,6 +4,9 @@
 #include "task.h"
 #include "main.h"
 
+#include <stdio.h>
+#include "bsp_oled.h"
+
 void app_star_all_task(void);
 
 #endif
