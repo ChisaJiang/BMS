@@ -11,6 +11,9 @@
 
 #define BQ7692_SYS_STAT_REG_ADDR 0x00
 
+#define OV_VOLATGE 4.2
+#define UV_VOLATGE 3.2
+
 typedef enum
 {
     eBQ7692_OK = 0,
@@ -24,6 +27,13 @@ typedef enum
 
 void bsp_bq7692_normalmode(void);
 void bsp_bq7692_shipmode(void);
+
+void bsp_bq7692_loadgain(void);
+void bsp_bq7692_loadoffset(void);
+
+void bsp_bq7692_config(void);
+void bsp_bq7692_read_cellvoltage(void);
+
 
 #endif
 
